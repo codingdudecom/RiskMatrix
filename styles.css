@@ -185,13 +185,14 @@ h3 { line-height: 1.25; }
 }
 @media (max-width: 44rem) {
   .shell { width: min(100% - 2rem, 34rem); }
+  .header-action { font-size: .875rem; padding-inline: .55rem; }
+  .header-inner nav { column-gap: 1rem; }
   .hero, .split, .detail-grid, .model-grid, .steps { grid-template-columns: 1fr; }
   .desktop-break { display: none; }
   .hero-visual { justify-self: start; }
   .model { grid-template-rows: auto; grid-row: auto; }
 }
 @media (max-width: 24rem) {
-  .header-action { font-size: .875rem; padding-inline: .5rem; }
   .brand { font-size: .925rem; }
   .thresholds { font-size: .875rem; }
 }
