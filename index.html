@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn how to build a risk matrix, compare 3×3, 4×4, and 5×5 models, and use risk ratings in governance, risk, and compliance.">
+  <meta name="theme-color" content="#f4f7f2">
+  <title>Risk Matrix Guide | Likelihood, Impact &amp; Scoring</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Risk Matrix Guide</a>
+      <nav aria-label="Main navigation">
+        <a href="#build">Build a matrix</a>
+        <a href="#models">Compare models</a>
+        <a href="#colors">Risk bands</a>
+        <a href="#grc">GRC</a>
+      </nav>
+      <a class="button header-action" href="https://riskrhino.com/risk-score-matrix">RiskRhino calculator</a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero shell" aria-labelledby="intro-title">
+      <div class="hero-copy">
+        <h1 id="intro-title">How to use a<br class="desktop-break"> <em>risk matrix</em></h1>
+        <p>A risk matrix plots how likely an event is against how serious its impact would be. The resulting rating helps teams decide which risks to address first.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#models">Compare matrix sizes</a>
+          <a class="text-link" href="#build">How to build one</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="visual-top"><span>Supplier outage</span><span>5 × 5 matrix</span></div>
+        <div class="visual-grid"><span class="vertical-axis">Likelihood</span><table class="matrix hero-matrix" aria-hidden="true">
+              <caption class="sr-only">5 by 5 risk matrix. Likelihood on rows, impact on columns.</caption>
+              <thead>
+                <tr>
+                  <td></td>
+                  <th scope="col">1</th>
+                  <th scope="col">2</th>
+                  <th scope="col">3</th>
+                  <th scope="col">4</th>
+                  <th scope="col">5</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">5</th>
+                  <td class="band-1">5</td>
+                  <td class="band-2">10</td>
+                  <td class="band-2">15</td>
+                  <td class="band-3">20</td>
+                  <td class="band-3">25</td>
+                </tr>
+                <tr>
+                  <th scope="row">4</th>
+                  <td class="band-0">4</td>
+                  <td class="band-1">8</td>
+                  <td class="band-2">12</td>
+                  <td class="band-3">16</td>
+                  <td class="band-3">20</td>
+                </tr>
+                <tr>
+                  <th scope="row">3</th>
+                  <td class="band-0">3</td>
+                  <td class="band-1">6</td>
+                  <td class="band-1">9</td>
+                  <td class="band-2 selected">12</td>
+                  <td class="band-2">15</td>
+                </tr>
+                <tr>
+                  <th scope="row">2</th>
+                  <td class="band-0">2</td>
+                  <td class="band-0">4</td>
+                  <td class="band-1">6</td>
+                  <td class="band-1">8</td>
+                  <td class="band-2">10</td>
+                </tr>
+                <tr>
+                  <th scope="row">1</th>
+                  <td class="band-0">1</td>
+                  <td class="band-0">2</td>
+                  <td class="band-0">3</td>
+                  <td class="band-0">4</td>
+                  <td class="band-1">5</td>
+                </tr>
+              </tbody>
+            </table><span class="horizontal-axis">Impact</span></div>
+        <div class="visual-bottom"><span>Likelihood 3 × Impact 4</span><strong>12 · High risk</strong></div>
+      </div>
+    </section>
+
+    <section class="build" id="build" aria-labelledby="build-title">
+      <div class="shell">
+        <div class="section-head split">
+          <h2 id="build-title">Build a risk matrix</h2>
+          <p>Start with one event and a time frame, such as a supplier outage over the next 12 months. Agree on what each rating means before scoring the event.</p>
+        </div>
+        <ol class="steps">
+          <li><h3>Define likelihood</h3><p>Decide how to judge the chance of the event within the time frame. Use plain descriptions, frequency ranges, or probability ranges that fit your evidence.</p></li>
+          <li><h3>Define impact</h3><p>Describe what each level means for your organization. Use concrete measures such as downtime, financial loss, or disruption to a critical service.</p></li>
+          <li><h3>Score and classify</h3><p>Find the cell where the ratings meet. These examples multiply likelihood by impact, then use score ranges to assign risk bands.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="models" id="models" aria-labelledby="models-title">
+      <div class="shell">
+        <div class="section-head split">
+          <h2 id="models-title">One risk, three matrix sizes</h2>
+          <p>A key supplier could go offline in the next 12 months. Without a backup, a two-day outage would interrupt a critical operation. Here’s how one team might rate that scenario.</p>
+        </div>
+        <ul class="legend" aria-label="Risk band legend"><li><span class="band-0">L</span>Low</li><li><span class="band-1">M</span>Moderate</li><li><span class="band-2">H</span>High</li><li><span class="band-3">C</span>Critical</li></ul>
+        <div class="model-grid">
+        <article class="model">
+          <header><h3>3 × 3</h3><p>Use broad categories for an initial screening.</p></header>
+          <figure><table class="matrix">
+              <caption class="sr-only">3 by 3 risk matrix. Likelihood on rows, impact on columns.</caption>
+              <thead>
+                <tr>
+                  <td></td>
+                  <th scope="col">1<span class="sr-only">, Minor impact</span></th>
+                  <th scope="col">2<span class="sr-only">, Moderate impact</span></th>
+                  <th scope="col">3<span class="sr-only">, Major impact</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">3<span class="sr-only">, Likely likelihood</span></th>
+                  <td class="band-1">3<small aria-hidden="true">M</small><span class="sr-only">, Moderate</span></td>
+                  <td class="band-2">6<small aria-hidden="true">H</small><span class="sr-only">, High</span></td>
+                  <td class="band-3">9<small aria-hidden="true">C</small><span class="sr-only">, Critical</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">2<span class="sr-only">, Possible likelihood</span></th>
+                  <td class="band-0">2<small aria-hidden="true">L</small><span class="sr-only">, Low</span></td>
+                  <td class="band-1">4<small aria-hidden="true">M</small><span class="sr-only">, Moderate</span></td>
+                  <td class="band-2 selected">6<small aria-hidden="true">H</small><span class="sr-only">, High, supplier outage example</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">1<span class="sr-only">, Unlikely likelihood</span></th>
+                  <td class="band-0">1<small aria-hidden="true">L</small><span class="sr-only">, Low</span></td>
+                  <td class="band-0">2<small aria-hidden="true">L</small><span class="sr-only">, Low</span></td>
+                  <td class="band-1">3<small aria-hidden="true">M</small><span class="sr-only">, Moderate</span></td>
+                </tr>
+              </tbody>
+            </table>
+            <figcaption>Rows show likelihood. Columns show impact.</figcaption>
+          </figure>
+          <div class="rating"><span>Supplier outage</span><strong>2 × 3 = 6 · High</strong></div>
+          <div class="axes">
+            <div><h4>Likelihood</h4><ol><li><strong>1</strong> Unlikely</li><li><strong>2</strong> Possible</li><li><strong>3</strong> Likely</li></ol></div>
+            <div><h4>Impact</h4><ol><li><strong>1</strong> Minor</li><li><strong>2</strong> Moderate</li><li><strong>3</strong> Major</li></ol></div>
+          </div>
+        </article>
+        <article class="model">
+          <header><h3>4 × 4</h3><p>Use four levels when you want a scale with no middle category.</p></header>
+          <figure><table class="matrix">
+              <caption class="sr-only">4 by 4 risk matrix. Likelihood on rows, impact on columns.</caption>
+              <thead>
+                <tr>
+                  <td></td>
+                  <th scope="col">1<span class="sr-only">, Minor impact</span></th>
+                  <th scope="col">2<span class="sr-only">, Moderate impact</span></th>
+                  <th scope="col">3<span class="sr-only">, Major impact</span></th>
+                  <th scope="col">4<span class="sr-only">, Severe impact</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">4<span class="sr-only">, Likely likelihood</span></th>
+                  <td class="band-1">4<small aria-hidden="true">M</small><span class="sr-only">, Moderate</span></td>
+                  <td class="band-2">8<small aria-hidden="true">H</small><span class="sr-only">, High</span></td>
+                  <td class="band-3">12<small aria-hidden="true">C</small><span class="sr-only">, Critical</span></td>
+                  <td class="band-3">16<small aria-hidden="true">C</small><span class="sr-only">, Critical</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">3<span class="sr-only">, Possible likelihood</span></th>
+                  <td class="band-0">3<small aria-hidden="true">L</small><span class="sr-only">, Low</span></td>
+                  <td class="band-1">6<small aria-hidden="true">M</small><span class="sr-only">, Moderate</span></td>
+                  <td class="band-2 selected">9<small aria-hidden="true">H</small><span class="sr-only">, High, supplier outage example</span></td>
+                  <td class="band-3">12<small aria-hidden="true">C</small><span class="sr-only">, Critical</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">2<span class="sr-only">, Unlikely likelihood</span></th>
+                  <td class="band-0">2<small aria-hidden="true">L</small><span class="sr-only">, Low</span></td>
+                  <td class="band-1">4<small aria-hidden="true">M</small><span class="sr-only">, Moderate</span></td>
+                  <td class="band-1">6<small aria-hidden="true">M</small><span class="sr-only">, Moderate</span></td>
+                  <td class="band-2">8<small aria-hidden="true">H</small><span class="sr-only">, High</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">1<span class="sr-only">, Rare likelihood</span></th>
+                  <td class="band-0">1<small aria-hidden="true">L</small><span class="sr-only">, Low</span></td>
+                  <td class="band-0">2<small aria-hidden="true">L</small><span class="sr-only">, Low</span></td>
+                  <td class="band-0">3<small aria-hidden="true">L</small><span class="sr-only">, Low</span></td>
+                  <td class="band-1">4<small aria-hidden="true">M</small><span class="sr-only">, Moderate</span></td>
+                </tr>
+              </tbody>
+            </table>
+            <figcaption>Rows show likelihood. Columns show impact.</figcaption>
+          </figure>
+          <div class="rating"><span>Supplier outage</span><strong>3 × 3 = 9 · High</strong></div>
+          <div class="axes">
+            <div><h4>Likelihood</h4><ol><li><strong>1</strong> Rare</li><li><strong>2</strong> Unlikely</li><li><strong>3</strong> Possible</li><li><strong>4</strong> Likely</li></ol></div>
+            <div><h4>Impact</h4><ol><li><strong>1</strong> Minor</li><li><strong>2</strong> Moderate</li><li><strong>3</strong> Major</li><li><strong>4</strong> Severe</li></ol></div>
+          </div>
+        </article>
+        <article class="model">
+          <header><h3>5 × 5</h3><p>Use five levels when teams can reliably distinguish finer ratings.</p></header>
+          <figure><table class="matrix">
+              <caption class="sr-only">5 by 5 risk matrix. Likelihood on rows, impact on columns.</caption>
+              <thead>
+                <tr>
+                  <td></td>
+                  <th scope="col">1<span class="sr-only">, Negligible impact</span></th>
+                  <th scope="col">2<span class="sr-only">, Minor impact</span></th>
+                  <th scope="col">3<span class="sr-only">, Moderate impact</span></th>
+                  <th scope="col">4<span class="sr-only">, Major impact</span></th>
+                  <th scope="col">5<span class="sr-only">, Severe impact</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">5<span class="sr-only">, Almost certain likelihood</span></th>
+                  <td class="band-1">5<small aria-hidden="true">M</small><span class="sr-only">, Moderate</span></td>
+                  <td class="band-2">10<small aria-hidden="true">H</small><span class="sr-only">, High</span></td>
+                  <td class="band-2">15<small aria-hidden="true">H</small><span class="sr-only">, High</span></td>
+                  <td class="band-3">20<small aria-hidden="true">C</small><span class="sr-only">, Critical</span></td>
+                  <td class="band-3">25<small aria-hidden="true">C</small><span class="sr-only">, Critical</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">4<span class="sr-only">, Likely likelihood</span></th>
+                  <td class="band-0">4<small aria-hidden="true">L</small><span class="sr-only">, Low</span></td>
+                  <td class="band-1">8<small aria-hidden="true">M</small><span class="sr-only">, Moderate</span></td>
+                  <td class="band-2">12<small aria-hidden="true">H</small><span class="sr-only">, High</span></td>
+                  <td class="band-3">16<small aria-hidden="true">C</small><span class="sr-only">, Critical</span></td>
+                  <td class="band-3">20<small aria-hidden="true">C</small><span class="sr-only">, Critical</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">3<span class="sr-only">, Possible likelihood</span></th>
+                  <td class="band-0">3<small aria-hidden="true">L</small><span class="sr-only">, Low</span></td>
+                  <td class="band-1">6<small aria-hidden="true">M</small><span class="sr-only">, Moderate</span></td>
+                  <td class="band-1">9<small aria-hidden="true">M</small><span class="sr-only">, Moderate</span></td>
+                  <td class="band-2 selected">12<small aria-hidden="true">H</small><span class="sr-only">, High, supplier outage example</span></td>
+                  <td class="band-2">15<small aria-hidden="true">H</small><span class="sr-only">, High</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">2<span class="sr-only">, Unlikely likelihood</span></th>
+                  <td class="band-0">2<small aria-hidden="true">L</small><span class="sr-only">, Low</span></td>
+                  <td class="band-0">4<small aria-hidden="true">L</small><span class="sr-only">, Low</span></td>
+                  <td class="band-1">6<small aria-hidden="true">M</small><span class="sr-only">, Moderate</span></td>
+                  <td class="band-1">8<small aria-hidden="true">M</small><span class="sr-only">, Moderate</span></td>
+                  <td class="band-2">10<small aria-hidden="true">H</small><span class="sr-only">, High</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">1<span class="sr-only">, Rare likelihood</span></th>
+                  <td class="band-0">1<small aria-hidden="true">L</small><span class="sr-only">, Low</span></td>
+                  <td class="band-0">2<small aria-hidden="true">L</small><span class="sr-only">, Low</span></td>
+                  <td class="band-0">3<small aria-hidden="true">L</small><span class="sr-only">, Low</span></td>
+                  <td class="band-0">4<small aria-hidden="true">L</small><span class="sr-only">, Low</span></td>
+                  <td class="band-1">5<small aria-hidden="true">M</small><span class="sr-only">, Moderate</span></td>
+                </tr>
+              </tbody>
+            </table>
+            <figcaption>Rows show likelihood. Columns show impact.</figcaption>
+          </figure>
+          <div class="rating"><span>Supplier outage</span><strong>3 × 4 = 12 · High</strong></div>
+          <div class="axes">
+            <div><h4>Likelihood</h4><ol><li><strong>1</strong> Rare</li><li><strong>2</strong> Unlikely</li><li><strong>3</strong> Possible</li><li><strong>4</strong> Likely</li><li><strong>5</strong> Almost certain</li></ol></div>
+            <div><h4>Impact</h4><ol><li><strong>1</strong> Negligible</li><li><strong>2</strong> Minor</li><li><strong>3</strong> Moderate</li><li><strong>4</strong> Major</li><li><strong>5</strong> Severe</li></ol></div>
+          </div>
+        </article>
+        </div>
+        <p class="model-note">The scores of 6, 9, and 12 describe the same scenario on different scales. Compare each score with the bands defined for its own matrix.</p>
+      </div>
+    </section>
+
+    <section class="colors" id="colors" aria-labelledby="colors-title">
+      <div class="shell detail-grid">
+        <div class="section-head">
+          <h2 id="colors-title">What the colors mean</h2>
+          <p>Each color represents a risk band. Set thresholds based on how much risk your organization is willing to take. Decide what action each band calls for, from routine monitoring to urgent escalation.</p>
+          <p>These ranges are illustrative. Teams can also set an override, such as requiring review for any severe safety impact.</p>
+        </div>
+        <div class="band-card">
+          <table class="thresholds">
+            <caption>Example score ranges by matrix size</caption>
+            <thead>
+                <tr>
+                  <th scope="col">Risk band</th>
+                  <th scope="col">3 × 3</th>
+                  <th scope="col">4 × 4</th>
+                  <th scope="col">5 × 5</th>
+                </tr>
+              </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><span class="band-0">L</span>Low</th>
+                <td>1–2</td>
+                <td>1–3</td>
+                <td>1–4</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="band-1">M</span>Moderate</th>
+                <td>3–4</td>
+                <td>4–6</td>
+                <td>5–9</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="band-2">H</span>High</th>
+                <td>5–7</td>
+                <td>7–11</td>
+                <td>10–15</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="band-3">C</span>Critical</th>
+                <td>8–9</td>
+                <td>12–16</td>
+                <td>16–25</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="grc" id="grc" aria-labelledby="grc-title">
+      <div class="shell detail-grid">
+        <div class="section-head">
+          <h2 id="grc-title">How GRC teams use it</h2>
+          <p>In governance, risk, and compliance (GRC), a matrix helps teams prioritize entries in a risk register and agree on who acts next.</p>
+        </div>
+        <ol class="grc-flow">
+          <li><h3>Record the initial rating</h3><p>Document the outage scenario, its potential downtime, and the reason for the High rating. Assign an owner in procurement or operations.</p></li>
+          <li><h3>Plan and assess controls</h3><p>Choose a response, such as qualifying a backup supplier. Once the backup is tested, reassess the risk that remains. This is called residual risk.</p></li>
+          <li><h3>Review and escalate</h3><p>Compare the residual rating with the agreed thresholds. Follow your escalation rules if it exceeds them, and review the rating when supplier conditions change.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="cta shell" aria-labelledby="cta-title">
+      <div class="cta-inner">
+        <div><h2 id="cta-title">Score a risk of your own</h2><p>Enter your own likelihood and impact ratings in the RiskRhino calculator.</p></div>
+        <a class="button cta-button" href="https://riskrhino.com/risk-score-matrix">Open the RiskRhino calculator</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Risk Matrix Guide</a><a href="#top">Back to top</a></div>
+  </footer>
+</body>
+</html>
